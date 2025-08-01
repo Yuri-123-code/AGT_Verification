@@ -1,0 +1,103 @@
+
+
+.container {
+    width: 100%;
+    height: auto;
+}
+
+.container nav {
+    width: 80%;
+    height: auto;
+}
+
+.text-cast {
+    color: #aaa;
+}
+
+.line {
+    text-decoration: none;
+}
+
+.dark {
+    color: black;
+}   
+
+footer {
+    margin-top: 70px;
+    bottom: 20%;
+}
+
+
+
+.list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.container nav .nav {
+    width: 50%;
+    height: 300px;
+    margin: 70px;
+    margin-left: 350px;
+}
+
+.circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+}
+
+.bd {
+    border-radius: 6px;
+}
+
+.user {
+    width: 90%;
+    height: 57px;
+    border-radius: 10px;
+    background-color: #eee;
+    cursor: pointer;
+}
+
+.user:hover {
+    background-color: #ddd;
+}
+
+.search-control {
+    width: 94%;
+    margin: 10px;
+}
+
+.search_user {
+    margin-left: 5px;
+}
+
+.img-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+}
+
+.name {
+    margin-top: 14px;
+    margin-left: 5px;
+    
+}
+
+.mother {
+    width: 100%;
+    display: grid;
+    height: 560px;
+}
+
+.mother .card {
+    width: 45%;
+    margin: auto;
+    height: 25%;
+    border: none;
+}
+
+.container nav .nav i {
+    font-size: 40px;
+}
+
